@@ -33,4 +33,18 @@ Why this exists
 ⦁	Prevents "wrong preset" mistakes when switching modes.
 ⦁	Keeps the tool safe and intentional (controlled automation).
 
+[![01-upload-complete-and-log.png](https://i.postimg.cc/TwdjSsxT/01-upload-complete-and-log.png)](https://postimg.cc/KKWg3J4W)
+# Upload: completion, backups, and logs
+This screenshot shows a full upload cycle: upload finishes successfully and the log proves what happened.
+## What it proves
+- Enabled mappings were processed for the selected preset and profile.
+- If backup is enabled, the remote file is downloaded first and stored locally.
+- Every action is written to the log (backup + upload destination).
+## What to look at
+- Popup: "Upload complete." confirms all enabled mappings finished without errors.
+- Log lines:
+  - `Backup OK: <remote> -> <local backup>`
+  - `Uploaded: <local> -> <remote>`
+## Why it matters
+Repeatable deployments with rollback safety and full visibility (no silent overwrites).
 
